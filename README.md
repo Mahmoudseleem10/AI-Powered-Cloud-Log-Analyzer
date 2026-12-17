@@ -31,3 +31,6 @@ terraform destroy -var="gemini_key=YOUR_KEY"
 ## Notes
 
 Never commit `terraform.tfstate` or your API key.
+
+
+![Architecture](docs/architecture.png)
