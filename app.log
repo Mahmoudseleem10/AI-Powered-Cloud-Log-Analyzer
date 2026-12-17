@@ -1,0 +1,6 @@
+2026-12-17 10:01:12 INFO  Server started on port 8080
+2026-12-17 10:03:45 ERROR db: connection to orders-db:5432 timed out after 30s
+2026-12-17 10:05:02 ERROR s3: AccessDenied when calling PutObject on bucket invoices
+2026-12-17 10:07:19 ERROR java.lang.OutOfMemoryError: Java heap space
+2026-12-17 10:09:33 ERROR nginx: 502 Bad Gateway, upstream payment-service refused connection
+2026-12-17 10:11:50 ERROR disk: No space left on device /var/log
